@@ -62,7 +62,7 @@ Exomizer is optional, needed to compress `llama2c64.prg` into smaller, easier to
 - On-premise inference
 - Safe: **your** data is completely under **your** control, it's not used to train new models
 - Doesn't require an expensive GPU
-- Waiting for the next token on a C64 is just as exciting as waiting for one coming from DeepSeek running on your laptop
+- Waiting for the next token on a C64 is just as exciting as waiting for the next Drop from the Pitch drop experiment.
 
 # Cons
 
